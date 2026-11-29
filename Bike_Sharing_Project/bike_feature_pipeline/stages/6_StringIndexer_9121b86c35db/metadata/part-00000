@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1792856470349,"sparkVersion":"3.5.3","uid":"StringIndexer_9121b86c35db","paramMap":{"outputCol":"weathersit_index","inputCol":"weathersit","handleInvalid":"keep"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_9121b86c35db__output","stringOrderType":"frequencyDesc"}}
